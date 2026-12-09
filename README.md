@@ -1,3 +1,28 @@
+<!-- multilingual-discovery:start -->
+**Kiro Native for OMP** — Kiro Native for OMP is an Oh My Pi provider extension for Kiro's streaming API, AWS Builder ID device login and dynamic model discovery.
+
+[English](README.md) · [日本語](docs/i18n/README.ja.md) · [한국어](docs/i18n/README.ko.md) · [简体中文](docs/i18n/README.zh-CN.md)
+
+日本語: KiroのストリーミングAPIとAWS Builder ID認証をOh My Piに接続する、TypeScript製プロバイダー拡張です。
+
+Fork of [dbc-hbin/kiro-native-omp](https://github.com/dbc-hbin/kiro-native-omp). See the linked project documentation for upstream authorship, distribution and license terms.
+
+**Start here:** [Install and sign in](README.md#install) · [Extension entry point](index.ts) · [Package requirements](package.json)
+
+<details>
+<summary>Quick answers</summary>
+
+**Is this a standalone coding agent?**
+
+No. It registers the kiro-native provider inside OMP; the extension entry point is index.ts.
+
+**Are the token usage figures exact?**
+
+No. Kiro reports credits, while output tokens are estimated locally; input and cache tokens remain zero in the documented integration.
+
+</details>
+<!-- multilingual-discovery:end -->
+
 # Kiro Native for OMP
 
 OMP provider extension for Kiro's runtime streaming API (`GenerateAssistantResponse`, AWS eventstream), with AWS Builder ID device login. Self-contained: `index.ts` registers the provider, no other checkout needed.
